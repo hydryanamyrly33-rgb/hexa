@@ -9,6 +9,10 @@ components, each under its own licence:
 - Parakeet TDT-CTC 110M (English) by NVIDIA — CC BY 4.0.
 - Whisper small / large-v3-turbo (optional downloads) by OpenAI — MIT.
 - Silero VAD by Silero Team — MIT.
+- Gigaspeech 3.3M Zipformer keyword-spotting weights by pkufool / the k2-fsa project — Apache 2.0
+  (https://github.com/k2-fsa/sherpa-onnx/releases/tag/kws-models); bundled only for the wake word.
+- Apache Commons Compress (and its Commons IO / Lang / Codec runtime pieces) — Apache 2.0;
+  used only to decode the BSDIFF40 bzip2 streams for verified delta updates.
 - sherpa-onnx by the k2-fsa project — Apache 2.0. Includes ONNX Runtime (MIT).
 - Vazirmatn typeface by Saber Rastikerdar — SIL Open Font License 1.1.
 - Lucide icons — ISC.
